@@ -1,0 +1,574 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": true
+  },
+  "name": "DiamondToys bear",
+  "model_identifier": "diamondtoys_bear",
+  "visible_box": [
+    2,
+    2,
+    2
+  ],
+  "variable_placeholders": "",
+  "resolution": {
+    "width": 64,
+    "height": 64
+  },
+  "elements": [
+    {
+      "name": "part_1",
+      "from": [
+        -5,
+        0,
+        -3
+      ],
+      "to": [
+        5,
+        8,
+        3
+      ],
+      "autouv": 0,
+      "color": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "3923c3a5-6220-4bc8-a3c7-2a65e31e68ac",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "visibility": true,
+      "locked": false,
+      "export": true
+    },
+    {
+      "name": "part_2",
+      "from": [
+        -4,
+        8,
+        -3
+      ],
+      "to": [
+        4,
+        14,
+        3
+      ],
+      "autouv": 0,
+      "color": 1,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "ca1ae6b9-3d9a-46d8-8f68-1bcaac3a3dc9",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "visibility": true,
+      "locked": false,
+      "export": true
+    },
+    {
+      "name": "part_3",
+      "from": [
+        -6,
+        12,
+        -2
+      ],
+      "to": [
+        -3,
+        15,
+        2
+      ],
+      "autouv": 0,
+      "color": 2,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "dfb07490-8068-42f2-b633-c29f34beb91c",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "visibility": true,
+      "locked": false,
+      "export": true
+    },
+    {
+      "name": "part_4",
+      "from": [
+        3,
+        12,
+        -2
+      ],
+      "to": [
+        6,
+        15,
+        2
+      ],
+      "autouv": 0,
+      "color": 3,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "73d099b3-f0ed-4d25-ae86-6468530baa6e",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "visibility": true,
+      "locked": false,
+      "export": true
+    },
+    {
+      "name": "part_5",
+      "from": [
+        -3,
+        4,
+        -4
+      ],
+      "to": [
+        -1,
+        6,
+        4
+      ],
+      "autouv": 0,
+      "color": 4,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "6c1b1b49-11a1-4ad8-9d51-83f1f8d13724",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "visibility": true,
+      "locked": false,
+      "export": true
+    },
+    {
+      "name": "part_6",
+      "from": [
+        1,
+        4,
+        -4
+      ],
+      "to": [
+        3,
+        6,
+        4
+      ],
+      "autouv": 0,
+      "color": 5,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "8c24c84c-5b53-4ce2-b78e-5a9d39033bce",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "visibility": true,
+      "locked": false,
+      "export": true
+    }
+  ],
+  "outliner": [
+    {
+      "name": "Toy",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "color": 0,
+      "children": [
+        "3923c3a5-6220-4bc8-a3c7-2a65e31e68ac",
+        "ca1ae6b9-3d9a-46d8-8f68-1bcaac3a3dc9",
+        "dfb07490-8068-42f2-b633-c29f34beb91c",
+        "73d099b3-f0ed-4d25-ae86-6468530baa6e",
+        "6c1b1b49-11a1-4ad8-9d51-83f1f8d13724",
+        "8c24c84c-5b53-4ce2-b78e-5a9d39033bce"
+      ],
+      "uuid": "22b56ce1-7573-4d24-a243-f414a4fc1e46"
+    }
+  ],
+  "textures": [
+    {
+      "path": "../resource-pack/assets/diamondtoys/textures/item/bear.png",
+      "name": "bear.png",
+      "folder": "",
+      "namespace": "",
+      "id": "tex_0",
+      "group": "",
+      "width": 64,
+      "height": 64,
+      "uv_width": 64,
+      "uv_height": 64,
+      "particle": true,
+      "use_as_default": true,
+      "layers": [],
+      "uuid": "390616f4-de54-4a02-8dea-5d2e483780fa",
+      "relative_path": true,
+      "source": null,
+      "render_mode": "default"
+    }
+  ],
+  "animations": [],
+  "uuid": "bf50ed3b-b3f1-4ea1-a384-187c85664fb9"
+}

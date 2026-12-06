@@ -1,0 +1,17 @@
+name: DiamondToys
+version: '${version}'
+main: ru.diamondland.toys.DiamondToysPlugin
+api-version: '1.21'
+authors: [DiamondLand]
+description: Collectible animated 3D holiday toys.
+commands:
+  toys:
+    description: DiamondToys main command
+    usage: /toys
+permissions:
+  diamondtoys.admin:
+    description: Full DiamondToys administration
+    default: op
+  diamondtoys.use:
+    description: Place and interact with toys
+    default: true

@@ -1,0 +1,27 @@
+name: Build DiamondToys
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14'
+      - name: Build and verify
+        run: gradle clean build --no-daemon
+      - name: Upload plugin JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: DiamondToys-1.0.0
+          path: build/libs/DiamondToys-1.0.0.jar
+          if-no-files-found: error

@@ -1,0 +1,21 @@
+settings:
+  interaction-distance: 5.0
+  protect-from-explosions: true
+  protect-from-fire: true
+  allow-owner-interaction: true
+  allow-public-petting: true
+  particles: true
+  sounds: true
+  idle-animation: true
+  autosave-seconds: 60
+  max-toys-per-player: 100
+resource-pack:
+  namespace: diamondtoys
+  base-material: PAPER
+  model-data-start: 1001
+storage:
+  file: toys.yml
+
+security:
+  # Generated automatically on first startup; do not share or reset this value.
+  secret: ''
